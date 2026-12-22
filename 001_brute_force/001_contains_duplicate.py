@@ -12,4 +12,4 @@ def contains_duplicate(duplicate_list):
                
 if __name__ == "__main__":
     duplicate_num_list = [1, 2, 33, 70, 45, 2, 25]
-    # print(contains_duplicate(duplicate_num_list))
+    print(contains_duplicate(duplicate_num_list))
