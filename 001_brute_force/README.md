@@ -16,3 +16,14 @@
 #### **What is the time complexity of Contains Duplicate ?**
 
 *The time complexity of this question is O(n²); according to data n, the steps will increase by `n*n` because there is a nested loop*
+
+### [**problem 2 : Brute force, count accurrences**](002_count_occurences.py)
+#### **What is the time complexity of Two sums ?**
+
+*The time complexity of this question is O(n²) because there is a nested loop here, so the steps here will increase by `n*n` according to n values*
+
+#### **Worst and best case of two sums**
+
+*When the elements with the targeted value are closest at the start and the targeted value is found quickly, that will be the best case scenario and its complexity will be O(1)*
+
+*And the worst case scenario will be where both elements are at the end whose combination gives the targeted value, due to which steps will increase, and here too values matter—how many `n` there are, because `n*n` steps happen, plus when a targeted value is not present in that n at all, then that will also be a worst case because here for the targeted value, every value of n will be checked in the whole n and it will go till the end, so here the steps will be `n*n`.*
