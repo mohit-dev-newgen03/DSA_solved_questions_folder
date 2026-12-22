@@ -13,11 +13,13 @@
 
 
 ### [**problem 1** : Brute force, contains duplicate](001_contains_duplicate.py)
+#### [problem 1 pytest file](001_contains_duplicate_test.py)
 #### **What is the time complexity of Contains Duplicate ?**
 
 *The time complexity of this question is O(n²); according to data n, the steps will increase by `n*n` because there is a nested loop*
 
 ### [**problem 2 : Brute force, count accurrences**](002_count_occurences.py)
+#### [problem 2 pytest file](002_count_occurences_test.py)
 #### **What is the time complexity of Two sums ?**
 
 *The time complexity of this question is O(n²) because there is a nested loop here, so the steps here will increase by `n*n` according to n values*
