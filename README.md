@@ -8,4 +8,4 @@ This repo contains all DSA questions, I solved so long in my self-learning CS jo
 ### ***List of all the topics***
 | # | Topic | Direct link |
 | :--- | :--- | :--- |
-| 1 | Brute force | [Click here for file](001_brute_force) |
+| 1 | Brute force | [Click here for the folder](001_brute_force) |
