@@ -11,4 +11,4 @@ def count_occurrences(nums, target):
 
 if __name__ == "__main__":
     nums_list = [1, 2, 33, 70, 45, 2, 25]
-    # print(count_occurrences(nums_list, 7))
+    print(count_occurrences(nums_list, 7))
