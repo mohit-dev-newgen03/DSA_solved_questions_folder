@@ -29,3 +29,24 @@ def optimal_contains_duplicate(duplicate_list):
 if __name__ == "__main__":
     duplicated_list = [1, 2, 3]
     print(optimal_contains_duplicate(duplicated_list))
+
+
+
+# Optimal version 02 of Contains duplicate
+
+def optimal_contains_duplicate_fast(contains_duplicate_list):
+    duplicate_set = set()
+
+    for index in contains_duplicate_list:
+
+        if contains_duplicate_list[index] in duplicate_set:
+            return True
+
+        duplicate_set.add(contains_duplicate_list[index])
+
+    return False
+
+
+if __name__ == "__main__":
+    duplicate_list = [1, 2, 3]
+    optimal_contains_duplicate_fast(duplicate_list)
