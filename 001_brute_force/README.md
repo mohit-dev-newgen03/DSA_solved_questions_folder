@@ -18,6 +18,12 @@
 
 *The time complexity of this question is O(n²); according to data n, the steps will increase by `n*n` because there is a nested loop*
 
+#### Optimal version 01 of Contains duplicate
+
+*I wrote an optimal version of the "Contains Duplicate" problem, marking my initial step into hash-based data structures using a set.*
+*In this first version, we can neatly convert the entire list into a set and simply compare the lengths of both to determine whether duplicates exist. This approach achieves a time complexity of O(n) without writing an explicit loop, while the space complexity is also O(n) since we store all elements of the list in the set.*
+
+
 ### [**problem 2 : Brute force, count accurrences**](002_count_occurences.py)
 #### [problem 2 pytest file](002_count_occurences_test.py)
 #### **What is the time complexity of Two sums ?**
