@@ -24,6 +24,12 @@
 *In this first version, we can neatly convert the entire list into a set and simply compare the lengths of both to determine whether duplicates exist. This approach achieves a time complexity of O(n) without writing an explicit loop, while the space complexity is also O(n) since we store all elements of the list in the set.*
 
 
+#### Optimal version 02 of Contains duplicate
+
+*This second version is slightly different because I used a loop to enable an early exit, making the solution even faster in practice.*
+*In this approach, we iterate through the list and add each element one by one into an existing set. If an element already exists in the set, the function immediately returns True, letting us know right away that the list contains duplicates. While the worst-case time and space complexities remain O(n), this approach is often faster in practice because it avoids copying the entire list upfront and terminates early as soon as a duplicate is found*
+
+
 ### [**problem 2 : Brute force, count accurrences**](002_count_occurences.py)
 #### [problem 2 pytest file](002_count_occurences_test.py)
 #### **What is the time complexity of Two sums ?**
