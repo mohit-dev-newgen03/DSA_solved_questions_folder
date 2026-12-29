@@ -12,7 +12,7 @@
 *To perform any operation, for n values it takes n steps according to n values; for that we use O(n), and here the steps increase linearly according to n values. Whereas O(n²) tells that for any n value, `n*n` O(n²) steps will be taken, and as values (data) increase, it will increase by `n*n`*
 
 
-### [**problem 1** : Brute force, contains duplicate](001_contains_duplicate.py)
+### [**problem 1** : Brute force](001_contains_duplicate.py)
 #### [problem 1 pytest file](001_contains_duplicate_test.py)
 #### **What is the time complexity of Contains Duplicate ?**
 
@@ -32,6 +32,13 @@
 
 ### [**problem 2 : Brute force, count accurrences**](002_count_occurences.py)
 #### [problem 2 pytest file](002_count_occurences_test.py)
+
+
+
+
+
+### [**problem 3 : Two sums, Brute force version**](003_two_sum.py)
+#### [problem 3 pytest file](003_two_sum_test.py)
 #### **What is the time complexity of Two sums ?**
 
 *The time complexity of this question is O(n²) because there is a nested loop here, so the steps here will increase by `n*n` according to n values*
@@ -41,3 +48,15 @@
 *When the elements with the targeted value are closest at the start and the targeted value is found quickly, that will be the best case scenario and its complexity will be O(1)*
 
 *And the worst case scenario will be where both elements are at the end whose combination gives the targeted value, due to which steps will increase, and here too values matter—how many `n` there are, because `n*n` steps happen, plus when a targeted value is not present in that n at all, then that will also be a worst case because here for the targeted value, every value of n will be checked in the whole n and it will go till the end, so here the steps will be `n*n`.*
+
+
+### [**problem 3 : Two sums, Optimal version**](003_two_sum.py)
+
+*In this approach, we solve the **Two Sum** problem using a dictionary (`dict`). While the brute-force solution gives us $O(n^2)$ time complexity with $O(1)$ space complexity, here we trade space to save time (**space-time trade-off**).*
+
+
+*As we iterate through the list, we calculate the **complement** by subtracting the current element from the target (`target - num`).*
+*We check if this complement already exists among the dictionary keys (`seen`), If it exists, we immediately retrieve its index from the dictionary and return both indices, Otherwise, we store the current number as the **key** and its index as the **value** (`seen[num] = i`).*
+
+**Complexity Analysis**
+*Time Complexity: `O(n)` — We traverse the list only once, and dictionary lookups take `O(1)` average time, **Space Complexity:** `O(n)` — In the worst case, we store up to `n` elements in the dictionary, meaning memory usage scales linearly with the input size.*
