@@ -33,8 +33,10 @@
 ### [**problem 2 : Brute force, count accurrences**](002_count_occurences.py)
 #### [problem 2 pytest file](002_count_occurences_test.py)
 
+*Complexity Analysis*
 
-
+*- **Time Complexity:** `O(n)` — The execution time grows linearly with the input size `n`. Since the loop always runs through all `n` iterations regardless of whether the target is found early or not, the best, average, and worst-case time complexities are all `O(n)`.*
+*- **Space Complexity:** `O(1)` — It uses constant extra memory regardless of the input size.*
 
 
 ### [**problem 3 : Two sums, Brute force version**](003_two_sum.py)
