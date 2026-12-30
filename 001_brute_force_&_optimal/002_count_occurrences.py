@@ -1,4 +1,4 @@
-# problem 2 : Brute force, count accurrences
+# problem 2 : Brute force, count occurrences
 
 def count_occurrences(nums, target):
     occurrences = 0
